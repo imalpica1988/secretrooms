@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecretRooms: list your adults-only space in Florida</title>
+<meta name="description" content="An overnight booking platform for adults-only homes, rooms and private spaces. Now signing Florida hosts ahead of guest bookings in summer 2027.">
+<meta property="og:title" content="SecretRooms: list your adults-only space in Florida">
+<meta property="og:description" content="An overnight booking platform for adults-only homes, rooms and private spaces. Now signing Florida hosts.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#140B12;font-family:'Instrument Sans',system-ui,sans-serif;color:#F3E4DC}
+a{color:#F3E4DC}a:hover{color:#F2B46D}
+input,select,textarea,button{font-family:inherit}
+input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:2px solid #F2B46D;outline-offset:3px}
+.sr-stage{transform:perspective(1300px) rotateX(var(--rx,4deg)) rotateY(var(--ry,-14deg));transform-style:preserve-3d;transition:transform .25s ease-out}
+.sr-z1{transform:translateZ(60px)}
+.sr-z2{transform:translateZ(130px) rotate(-8deg);animation:sr-bob 7s ease-in-out infinite}
+.sr-room{transform:perspective(900px) rotateX(0) rotateY(0);transition:transform .45s cubic-bezier(.2,.7,.2,1);animation:sr-float 8s ease-in-out infinite}
+.sr-card:nth-child(2) .sr-room{animation-delay:-2.6s}.sr-card:nth-child(3) .sr-room{animation-delay:-5.2s}
+.sr-card:hover .sr-room,.sr-card:focus-within .sr-room{transform:perspective(900px) rotateX(10deg) rotateY(-14deg) scale(1.06)}
+.sr-glow{animation:sr-breathe 6s ease-in-out infinite}
+@keyframes sr-float{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes sr-bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@keyframes sr-breathe{0%,100%{opacity:.55}50%{opacity:.95}}
+@media (prefers-reduced-motion:reduce){.sr-room,.sr-z2,.sr-glow{animation:none}.sr-stage,.sr-room{transition:none}}
+.sr-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div style="background: #140B12; color: #F3E4DC; min-height: 100vh; overflow-x: hidden">
+
+<header style="max-width: 1180px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg aria-hidden="true" width="26" height="34" viewBox="0 0 26 34" fill="none"><rect x="1" y="1" width="24" height="32" rx="12" stroke="#C89B5A" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="#F2B46D"/><path d="M11 15h4l2 10h-8z" fill="#F2B46D"/></svg>
+<span style="font-family: Fraunces, serif; font-weight: 600; font-size: 26px; letter-spacing: -0.01em">SecretRooms</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
+<span style="font-size: 15px; color: #C9B3AE">Adults only, 18+</span>
+<a href="#apply" style="display: inline-block; padding: 12px 22px; border: 1px solid #C89B5A; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none">List your space</a>
+</div>
+</header>
+
+<section id="hero" style="position: relative; max-width: 1180px; margin: 0 auto; padding: 48px 24px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: clamp(44px, 6.4vw, 84px); line-height: 0.98; letter-spacing: -0.025em">Open your door to guests who came for exactly this.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #E3CFC8; max-width: 540px">SecretRooms is an overnight booking platform for adults-only homes, rooms and private spaces. We're signing Florida hosts now, before guest bookings open.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center">
+<a href="#apply" style="display: inline-block; padding: 18px 32px; background: #F2B46D; color: #140B12; border-radius: 999px; font-weight: 600; font-size: 18px; text-decoration: none; box-shadow: 0 0 48px rgba(242,180,109,0.35)">Apply to host</a>
+<span style="font-size: 15px; color: #C9B3AE">Free to apply. Guest bookings open summer 2027.</span>
+</div>
+</div>
+
+<div style="flex: 1 1 360px; min-width: 0; display: flex; justify-content: center; position: relative">
+<div class="sr-glow" aria-hidden="true" style="position: absolute; width: 130%; height: 110%; left: -15%; top: -5%; background: radial-gradient(closest-side, rgba(242,180,109,0.34), rgba(142,27,50,0.22) 55%, rgba(20,11,18,0) 75%); pointer-events: none"></div>
+<div id="stage" class="sr-stage" style="position: relative; width: min(420px, 78vw); aspect-ratio: 4 / 5">
+<img src="assets/hero.webp" alt="An oxblood door standing ajar with warm light spilling through the gap" style="width: 100%; height: 100%; object-fit: cover; border-radius: 22px; box-shadow: 0 40px 90px rgba(0,0,0,0.6), 0 0 0 1px rgba(200,155,90,0.35)">
+<div class="sr-z1" style="position: absolute; top: 28px; right: -34px; background: rgba(30,18,27,0.86); border: 1px solid rgba(200,155,90,0.55); border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px; backdrop-filter: blur(8px)">
+<span style="font-size: 14px; color: #C9B3AE">Every guest</span>
+<span style="font-family: Fraunces, serif; font-size: 20px; color: #F2B46D">ID-verified 18+</span>
+</div>
+<img class="sr-z2" src="assets/key.webp" alt="" aria-hidden="true" style="position: absolute; width: 52%; left: -22%; bottom: -12%; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.6))">
+</div>
+</div>
+</section>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.02em">Step inside a SecretRooms stay</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E3CFC8; max-width: 620px">This is how a listing can be shown to guests: a short tour of the space, filmed to its best light.</p>
+<div style="position: relative; margin-top: 20px; border-radius: 28px; overflow: hidden; border: 1px solid rgba(200,155,90,0.45); box-shadow: 0 50px 110px rgba(0,0,0,0.6), 0 0 90px rgba(242,180,109,0.14); background: #0C060A">
+<video src="assets/tour.mp4" poster="assets/poster.jpg" controls autoplay muted loop playsinline preload="metadata" aria-label="Example tour of an adults-only suite: an oxblood door opens onto a velvet bedroom and a marble bathroom, then returns to a St. Andrew's cross in the bedroom corner" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover"></video>
+</div>
+<p style="margin: 0; font-size: 14px; color: #C9B3AE">Example tour. A rendered concept, not a real listing.</p>
+</section>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 24px 24px 96px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.02em">Three kinds of space, one kind of guest</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E3CFC8; max-width: 620px">Guests search for adults-only stays on purpose, so you can describe your space plainly and nobody is surprised at check-in.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; margin-top: 28px">
+<article class="sr-card" tabindex="0" style="flex: 1 1 280px; min-width: 0; background: linear-gradient(180deg, #24131E 0%, #1A0E17 100%); border: 1px solid #3B2230; border-radius: 28px; padding: 12px 28px 32px; display: flex; flex-direction: column; gap: 10px">
+<img class="sr-room" src="assets/villa.webp" alt="Miniature model of a private villa with a lit pool behind tall hedges" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; filter: drop-shadow(0 30px 34px rgba(0,0,0,0.55))">
+<h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Entire home</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D8C3BD">The whole property, private from the street. Pool, hot tub and hedges are selling points here.</p>
+</article>
+<article class="sr-card" tabindex="0" style="flex: 1 1 280px; min-width: 0; background: linear-gradient(180deg, #24131E 0%, #1A0E17 100%); border: 1px solid #3B2230; border-radius: 28px; padding: 12px 28px 32px; display: flex; flex-direction: column; gap: 10px">
+<img class="sr-room" src="assets/suite.webp" alt="Miniature model of a velvet bedroom suite with a copper bathtub" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; filter: drop-shadow(0 30px 34px rgba(0,0,0,0.55))">
+<h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Private room</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D8C3BD">A suite inside your home, with its own rules. You say whether you're on site during the stay.</p>
+</article>
+<article class="sr-card" tabindex="0" style="flex: 1 1 280px; min-width: 0; background: linear-gradient(180deg, #24131E 0%, #1A0E17 100%); border: 1px solid #3B2230; border-radius: 28px; padding: 12px 28px 32px; display: flex; flex-direction: column; gap: 10px">
+<img class="sr-room" src="assets/lounge.webp" alt="Miniature model of a curtained lounge with a curved velvet sofa" style="width: 100%; aspect-ratio: 1 / 1; object-fit: contain; filter: drop-shadow(0 30px 34px rgba(0,0,0,0.55))">
+<h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Dedicated space</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D8C3BD">A room built for adults. List the equipment and amenities so guests know what they're booking.</p>
+</article>
+</div>
+</section>
+
+<section style="background: linear-gradient(180deg, #1E0D15 0%, #2A0F1A 100%); padding: 88px 0">
+<div style="max-width: 1180px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.02em">From application to first booking</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E3CFC8">You set the nightly rate, cleaning fee, deposit, guest limit and house rules. Guests see all of it before they book.</p>
+</div>
+<ol style="flex: 2 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0">
+<li style="display: flex; gap: 24px; padding: 24px 0; border-bottom: 1px solid #4A2634">
+<span aria-hidden="true" style="font-family: Fraunces, serif; font-size: 56px; line-height: 1; color: #C89B5A; min-width: 44px">1</span>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Apply</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">Tell us about your space in the form below. It takes about two minutes.</p></div>
+</li>
+<li style="display: flex; gap: 24px; padding: 24px 0; border-bottom: 1px solid #4A2634">
+<span aria-hidden="true" style="font-family: Fraunces, serif; font-size: 56px; line-height: 1; color: #C89B5A; min-width: 44px">2</span>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Get verified</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">We confirm your identity and your right to list the space, then help you build the listing.</p></div>
+</li>
+<li style="display: flex; gap: 24px; padding: 24px 0">
+<span aria-hidden="true" style="font-family: Fraunces, serif; font-size: 56px; line-height: 1; color: #C89B5A; min-width: 44px">3</span>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Go live at launch</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">Your listing is ready the day guest bookings open, ahead of hosts who join later.</p></div>
+</li>
+</ol>
+</div>
+</section>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.02em; max-width: 720px">The house rules we hold every host to</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border-top: 1px solid #4A2634">
+<div style="padding: 28px 28px 28px 0; border-bottom: 1px solid #4A2634; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 22px; color: #F2B46D">Overnight only</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">Guests book by the night. No hourly bookings.</p></div>
+<div style="padding: 28px 28px 28px 0; border-bottom: 1px solid #4A2634; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 22px; color: #F2B46D">Adults only</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">Every host and guest is ID-verified as 18 or older.</p></div>
+<div style="padding: 28px 28px 28px 0; border-bottom: 1px solid #4A2634; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 22px; color: #F2B46D">Yours to list</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">You own the space or have written permission, and hold any local licence it needs.</p></div>
+<div style="padding: 28px 28px 28px 0; border-bottom: 1px solid #4A2634; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 22px; color: #F2B46D">Space only</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">You rent the space. No paid services of any kind.</p></div>
+<div style="padding: 28px 28px 28px 0; border-bottom: 1px solid #4A2634; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: 22px; color: #F2B46D">Clean every stay</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #E3CFC8">You meet our cleaning standard between guests and disclose any cameras.</p></div>
+</div>
+</section>
+
+<section id="apply" style="position: relative; background: #1E0D15; padding: 96px 0">
+<div style="max-width: 1180px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: clamp(36px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.02em">Apply to host</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E3CFC8">Tell us about the space and we'll reply by email.</p>
+<img src="assets/key.webp" alt="" aria-hidden="true" class="sr-room" style="width: min(260px, 60%); filter: drop-shadow(0 26px 30px rgba(0,0,0,0.6))">
+</div>
+<div style="flex: 2 1 480px; min-width: 0; background: #24131E; border: 1px solid #4A2634; border-radius: 28px; padding: clamp(24px, 4vw, 44px); box-shadow: 0 40px 80px rgba(0,0,0,0.45)">
+<div id="formWrap">
+<form id="hostForm" style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; gap: 22px">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<label for="h-name" style="font-size: 15px; font-weight: 600">Your name</label>
+<input id="h-name" name="name" type="text" required="required" autocomplete="name" style="padding: 15px; font-size: 16px; background: #140B12; color: #F3E4DC; border: 1px solid #7A5560; border-radius: 12px">
+</div>
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<label for="h-email" style="font-size: 15px; font-weight: 600">Email</label>
+<input id="h-email" name="email" type="email" required="required" autocomplete="email" style="padding: 15px; font-size: 16px; background: #140B12; color: #F3E4DC; border: 1px solid #7A5560; border-radius: 12px">
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 22px">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<label for="h-phone" style="font-size: 15px; font-weight: 600">Phone (optional)</label>
+<input id="h-phone" name="phone" type="tel" autocomplete="tel" style="padding: 15px; font-size: 16px; background: #140B12; color: #F3E4DC; border: 1px solid #7A5560; border-radius: 12px">
+</div>
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<label for="h-city" style="font-size: 15px; font-weight: 600">City in Florida</label>
+<input id="h-city" name="city" type="text" required="required" style="padding: 15px; font-size: 16px; background: #140B12; color: #F3E4DC; border: 1px solid #7A5560; border-radius: 12px">
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="h-type" style="font-size: 15px; font-weight: 600">What are you listing?</label>
+<select id="h-type" name="type" style="padding: 15px; font-size: 16px; background: #140B12; color: #F3E4DC; border: 1px solid #7A5560; border-radius: 12px">
+<option>Entire home</option>
+<option>Private room</option>
+<option>Dedicated space</option>
+</select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="h-about" style="font-size: 15px; font-weight: 600">Tell us about the space</label>
+<textarea id="h-about" name="about" rows="4" style="padding: 15px; font-size: 16px; background: #140B12; color: #F3E4DC; border: 1px solid #7A5560; border-radius: 12px; resize: vertical"></textarea>
+<span style="font-size: 14px; color: #C9B3AE">How many it sleeps, what's on site, and whether you list anywhere else today.</span>
+</div>
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.5; min-height: 44px">
+<input type="checkbox" name="confirm" required="required" style="width: 22px; height: 22px; margin-top: 2px; accent-color: #F2B46D">
+<span>I am 18 or older, and I own this space or have permission to list it.</span>
+</label>
+<div class="sr-hp" aria-hidden="true"><label for="h-website">Website</label><input id="h-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<p id="formError" role="alert" hidden style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFB4A8">Your application was not sent. Check your email address and try again.</p>
+<button id="sendBtn" type="submit" style="align-self: flex-start; padding: 18px 32px; background: #F2B46D; color: #140B12; border: 0; border-radius: 999px; font-weight: 600; font-size: 18px; cursor: pointer">Send application</button>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #C9B3AE">We use your details only to contact you about hosting.</p>
+</form>
+</div>
+<div id="sentWrap" hidden>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: 36px">Application sent</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #E3CFC8">We'll email you to verify your details and start your listing.</p>
+<button type="button" id="againBtn" style="align-self: flex-start; padding: 14px 24px; min-height: 44px; background: transparent; color: #F3E4DC; border: 1px solid #C89B5A; border-radius: 999px; font-weight: 600; font-size: 15px; cursor: pointer">Apply with another space</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="max-width: 1180px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; font-size: 14px; color: #C9B3AE">
+<span>SecretRooms, Florida</span>
+<span>For adults 18 and older. Overnight stays only.</span>
+</footer>
+
+</div>
+<script>
+(function () {
+  var stage = document.getElementById("stage"), hero = document.getElementById("hero");
+  hero.addEventListener("mousemove", function (e) {
+    var r = hero.getBoundingClientRect();
+    var px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
+    stage.style.setProperty("--ry", (px * 26 - 6).toFixed(2) + "deg");
+    stage.style.setProperty("--rx", (-py * 16).toFixed(2) + "deg");
+  });
+  hero.addEventListener("mouseleave", function () { stage.style.removeProperty("--ry"); stage.style.removeProperty("--rx"); });
+
+  var form = document.getElementById("hostForm"), formWrap = document.getElementById("formWrap"),
+      sentWrap = document.getElementById("sentWrap"), err = document.getElementById("formError"),
+      btn = document.getElementById("sendBtn");
+  var ENDPOINT = "https://api.hsforms.com/submissions/v3/integration/submit/246447276/43168e7f-76d0-46e9-b7ef-4e9bfcd18f5c";
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = new FormData(form);
+    function v(k) { return String(f.get(k) || "").trim(); }
+    if (v("website")) { formWrap.hidden = true; sentWrap.hidden = false; return; }
+    var parts = v("name").split(/\s+/), first = parts.shift() || "", last = parts.join(" ");
+    var fields = [
+      { name: "firstname", value: first }, { name: "lastname", value: last },
+      { name: "email", value: v("email") }, { name: "phone", value: v("phone") },
+      { name: "city", value: v("city") },
+      { name: "message", value: ("Space type: " + v("type") + "\n\n" + v("about")).trim() }
+    ].filter(function (x) { return x.value; });
+    err.hidden = true; btn.disabled = true; btn.textContent = "Sending application";
+    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ fields: fields, context: { pageUri: location.href, pageName: document.title } }) })
+      .then(function (res) { if (!res.ok) throw new Error("rejected"); formWrap.hidden = true; sentWrap.hidden = false; form.reset(); })
+      .catch(function () { err.hidden = false; })
+      .then(function () { btn.disabled = false; btn.textContent = "Send application"; });
+  });
+  document.getElementById("againBtn").addEventListener("click", function () { sentWrap.hidden = true; formWrap.hidden = false; });
+})();
+</script>
+</body>
+</html>
