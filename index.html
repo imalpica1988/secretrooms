@@ -35,6 +35,14 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:2px solid #
 @media (prefers-reduced-motion:reduce){.sr-room,.sr-z2,.sr-glow{animation:none}.sr-stage,.sr-room{transition:none}}
 .sr-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 [hidden]{display:none!important}
+@media (max-width:640px){
+#hero{padding-top:24px!important;padding-bottom:72px!important;gap:40px!important}
+#stage{width:min(340px,64vw)!important;--ry:-6deg;--rx:2deg}
+.sr-key{width:42%!important;left:-6%!important;bottom:-9%!important}
+.sr-badge{right:-14px!important;top:16px!important;padding:10px 14px!important}
+.sr-badge span:last-child{font-size:17px!important}
+}
+
 </style>
 </head>
 <body>
@@ -65,11 +73,11 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:2px solid #
 <div class="sr-glow" aria-hidden="true" style="position: absolute; width: 130%; height: 110%; left: -15%; top: -5%; background: radial-gradient(closest-side, rgba(242,180,109,0.34), rgba(142,27,50,0.22) 55%, rgba(20,11,18,0) 75%); pointer-events: none"></div>
 <div id="stage" class="sr-stage" style="position: relative; width: min(420px, 78vw); aspect-ratio: 4 / 5">
 <img src="assets/hero.webp" alt="An oxblood door standing ajar with warm light spilling through the gap" style="width: 100%; height: 100%; object-fit: cover; border-radius: 22px; box-shadow: 0 40px 90px rgba(0,0,0,0.6), 0 0 0 1px rgba(200,155,90,0.35)">
-<div class="sr-z1" style="position: absolute; top: 28px; right: -34px; background: rgba(30,18,27,0.86); border: 1px solid rgba(200,155,90,0.55); border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px; backdrop-filter: blur(8px)">
+<div class="sr-z1 sr-badge" style="position: absolute; top: 28px; right: -34px; background: rgba(30,18,27,0.86); border: 1px solid rgba(200,155,90,0.55); border-radius: 14px; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px; backdrop-filter: blur(8px)">
 <span style="font-size: 14px; color: #C9B3AE">Every guest</span>
 <span style="font-family: Fraunces, serif; font-size: 20px; color: #F2B46D">ID-verified 18+</span>
 </div>
-<img class="sr-z2" src="assets/key.webp" alt="" aria-hidden="true" style="position: absolute; width: 52%; left: -22%; bottom: -12%; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.6))">
+<img class="sr-z2 sr-key" src="assets/key.webp" alt="" aria-hidden="true" style="position: absolute; width: 52%; left: -22%; bottom: -12%; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.6))">
 </div>
 </div>
 </section>
